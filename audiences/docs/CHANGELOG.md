@@ -1,3 +1,8 @@
+# Version 3.2.3 (2026-12-03)
+
+**Improvements:**
+- Add the Fort Myers (`FTM`) and Charleston (`CHS`) territory abbreviations to the default `territory_abbreviations`.
+
 # Version 3.2.2 (2026-11-04)
 
 **Bug Fixes:**
