@@ -63,7 +63,7 @@ jobs:
       - name: Install non-ruby dependencies
         run: sudo apt-get install libpq-dev
       - name: 'mysql2 adapter'
-        uses: powerhome/github-actions-workflows/build-ruby-gem@6b1da8fa29815465ebc91e95e34b98dd2f730d69 # main
+        uses: powerhome/github-actions-workflows/build-ruby-gem@cf40c443c6643b7d626627c3f262a49cf97b60f2 # main
         env:
           DATABASE_ADAPTER: mysql2
           DATABASE_PORT: 3306
@@ -72,7 +72,7 @@ jobs:
           ruby: ${{ matrix.ruby }}
           gemfile: ${{ matrix.gemfile }}
       - name: 'postgresql adapter'
-        uses: powerhome/github-actions-workflows/build-ruby-gem@6b1da8fa29815465ebc91e95e34b98dd2f730d69 # main
+        uses: powerhome/github-actions-workflows/build-ruby-gem@cf40c443c6643b7d626627c3f262a49cf97b60f2 # main
         env:
           DATABASE_ADAPTER: postgresql
           DATABASE_PORT: 5432
@@ -82,7 +82,7 @@ jobs:
           gemfile: ${{ matrix.gemfile }}
 
   license-compliance:
-    uses: powerhome/github-actions-workflows/.github/workflows/license-compliance.yml@6b1da8fa29815465ebc91e95e34b98dd2f730d69 # main
+    uses: powerhome/github-actions-workflows/.github/workflows/license-compliance.yml@cf40c443c6643b7d626627c3f262a49cf97b60f2 # main
     with:
       workdir: audiences
 
