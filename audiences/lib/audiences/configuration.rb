@@ -28,7 +28,8 @@ module Audiences
     "Austin" => "AUS", "Charlotte" => "CLT", "Nashville" => "NSH", "Phoenix" => "PHX",
     "Pittsburgh" => "PIT", "San Antonio" => "SAO", "Fort Lauderdale" => "FLL", "Las Vegas" => "LVS",
     "Orlando" => "ORL", "Cincinnati" => "CIN", "Columbus" => "CLB", "Jacksonville" => "JAX",
-    "Oklahoma City" => "OKC", "Raleigh-Durham" => "RLD", "Cleveland" => "CLE"
+    "Oklahoma City" => "OKC", "Raleigh-Durham" => "RLD", "Cleveland" => "CLE", "Fort Myers" => "FTM",
+    "Charleston" => "CHS"
   }.freeze
 
   config_accessor(:territory_abbreviations) { DEFAULT_TERRITORY_ABBREVIATIONS }
