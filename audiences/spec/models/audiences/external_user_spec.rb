@@ -223,6 +223,19 @@ RSpec.describe Audiences::ExternalUser, :aggregate_failures do
       expect(extension_data["territoryAbbr"]).to eq("CUST")
     end
 
+    { "Fort Myers" => "FTM", "Charleston" => "CHS" }.each do |territory, abbreviation|
+      it "abbreviates #{territory} as #{abbreviation}" do
+        user = create_user(data: { "displayName" => "Test User" })
+        create_group(resource_type: "Territories", display_name: territory, external_users: [user])
+
+        scim_data = user.as_scim
+        extension_data = scim_data["urn:ietf:params:scim:schemas:extension:authservice:2.0:User"]
+
+        expect(extension_data["territory"]).to eq(territory)
+        expect(extension_data["territoryAbbr"]).to eq(abbreviation)
+      end
+    end
+
     it "returns nil for unknown territories" do
       user = create_user(data: { "displayName" => "Test User" })
       create_group(resource_type: "Territories", display_name: "Unknown Territory", external_users: [user])
