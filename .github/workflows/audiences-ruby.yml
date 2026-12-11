@@ -40,7 +40,7 @@ jobs:
           - gemfiles/rails_8_1.gemfile
     services:
       postgres:
-        image: postgres:latest
+        image: postgres:latest@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
         env:
           POSTGRES_USER: ${{ env.DATABASE_USER }}
           POSTGRES_PASSWORD: ${{ env.DATABASE_PASS }}
@@ -49,7 +49,7 @@ jobs:
           - 5432:5432
         options: --health-cmd pg_isready --health-interval 10s --health-timeout 5s --health-retries 5
       mysql:
-        image: mysql:latest
+        image: mysql:latest@sha256:93c94e990e630c23f5ad4858b2c0484db7679c931b5cde924783c0cdc312223e
         env:
           MYSQL_USER: ${{ env.DATABASE_USER }}
           MYSQL_PASSWORD: ${{ env.DATABASE_PASS }}
